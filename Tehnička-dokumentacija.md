@@ -1,20 +1,8 @@
-**Tehnička dokumentacija za ChessTracker <br>**
-_Softver za šahovsko rangiranje igrača <br>_
-**Kolegij:** Razvoj programskih proizvoda <br>
-**Akademska godina:** 2024./2025. <br>
-**Autor:** Nika Antolić, Luka Baksa, David Brckan, Tomislav Ćosić <br>
-**Datum:** prosinac 2025. godine <br>
-***
-
 # 1. Specifikacija korisničkih zahtjeva
 ## 1.1. Uvod
 Autor: _David Brckan_ <br>
 ### 1.1.1. Svrha
-Ovaj dokument je specifikacija softverskih zahtjeva čija je svrha pomoći svim korisnicima aplikacije ChessTracker. Dokument je namijenjen zaposlenicima šahovskog saveza, sucima, organizatorima šahovskih turnira, članovima šahovskih klubova te samim igračima. Administratori šahovskog saveza moći će kreirati korisničke profile šahovskih klubova i sudaca, korisnici u šahovskim klubovima kreirat će korisničke profile svojih igrača, a svi će moći pregledavati informacije o igračima i rezultatima turnira. Šahovski klubovi moći će prijaviti svoje igrače na turnire kao što će igrači to moći učiniti i samostalno, a organizatori turnira moći će upravljati turnirima od organizacije istih do prikaza konačnih rezultata. Dokument zadrži detaljno obrazložene funkcionalne i nefunkcionalne zahtjeve zahtjeve koji su namijenjeni timu koji radi na projektu:
-* Nika Antolić
-* Luka Baksa
-* David Brckan
-* Tomislav Ćosić
+Ovaj dokument je specifikacija softverskih zahtjeva čija je svrha pomoći svim korisnicima aplikacije ChessTracker. Dokument je namijenjen zaposlenicima šahovskog saveza, sucima, organizatorima šahovskih turnira, članovima šahovskih klubova te samim igračima. Administratori šahovskog saveza moći će kreirati korisničke profile šahovskih klubova i sudaca, korisnici u šahovskim klubovima kreirat će korisničke profile svojih igrača, a svi će moći pregledavati informacije o igračima i rezultatima turnira. Šahovski klubovi moći će prijaviti svoje igrače na turnire kao što će igrači to moći učiniti i samostalno, a organizatori turnira moći će upravljati turnirima od organizacije istih do prikaza konačnih rezultata. Dokument zadrži detaljno obrazložene funkcionalne i nefunkcionalne zahtjeve zahtjeve.
 
 Također, dokument ima svrhu praćenja napretka u fazi izrade aplikacije kao i kod validacije i verifikacije iste. Dokument je pisan na način da bude razumljiv krajnjim korisnicima.
 
@@ -131,7 +119,6 @@ Identifikator | FZ01
 **Izvor/Porijeklo** | Šahovski savez.
 
 #### FZ02 - Upravljanje igračima
-Autor: _Nika Antolić_ <br>
 Identifikator | F02 |
 --- | ---
 Zahtjev | Sustav će omogućiti klubu dodavanje i uređivanje računa šahovskih igrača, uz mogućnost deaktivacije računa igrača koji više nisu članovi kluba. |
@@ -141,7 +128,6 @@ Prioritet | 2 |
 Izvor/Podrijetlo | Klub |
 
 #### FZ03 - Upravljanje turnirima
-Autor: _Luka Baksa_ <br>
 Identifikator | FZ03
 -|-
 **Zahtjev** | Sustav će omogućiti šahovskom savezu upravljanje turnirom.
@@ -161,7 +147,6 @@ Identifikator | FZ04
 **Izvor/Porijeklo** | Šahovski savez.
 
 #### FZ05 - Generiranje parova
-Autor: _Luka Baksa_ <br>
 Identifikator | FZ05
 -|-
 **Zahtjev** | Sustav će omogućiti generiranje parova (kola) tijekom turnira.
@@ -171,7 +156,6 @@ Identifikator | FZ05
 **Izvor/Porijeklo** | Šahovski savez.
 
 #### FZ06 - Evidencija rezultata partija
-Autor: _Tomislav Ćosić_
 Identifikator|FZ06
 -|-
 **Zahtjev** | Sustav će omogućiti sudcima evidentiranje i ažuriranje rezultata partija
@@ -181,7 +165,6 @@ Identifikator|FZ06
 **Izvor/Porijeklo** | Šahovski savez.
 
 #### FZ07 - Prikaz rang-liste turnira
-Autor: _Tomislav Ćosić_
 Identifikator|FZ07
 -|-
 **Zahtjev** | Sustav će omogućiti sudcima generiranje rang-listi po završetku turnira
@@ -191,7 +174,6 @@ Identifikator|FZ07
 **Izvor/Porijeklo** | Šahovski savez
 
 #### FZ08 - Izračun rejtinga
-Autor: _Nika Antolić_ <br>
 Identifikator| F08 |
 --- | ---
 Zahtjev | Sustav će omogućiti automatski preračun rejtinga igrača nakon unosa rezultata partije koristeći odgovarajuću FIDE formulu. |
@@ -211,7 +193,6 @@ Identifikator | FZ09
 **Izvor/Porijeklo** | Šahovski savez.
 
 #### FZ10 - Pregled informacija o igračima
-Autor: _Tomislav Ćosić_
 Identifikator|FZ10
 -|-
 **Zahtjev** | Sustav će omogućiti pregled informacija o pojedinim igračima
@@ -221,7 +202,6 @@ Identifikator|FZ10
 **Izvor/Porijeklo** | Šahovski savez
 
 #### FZ11 - Generiranje izvještaja o igračima
-Autor: _Nika Antolić_ <br>
 Identifikator | F11 |
 --- | ---
 Zahtjev | Sustav će omogućiti šahovskom savezu generiranje izvještaja o broju registriranih šahista, statistici igrača (rejting, broj odigranih partija) te statistici kluba (broj igrača, datum osnivanja). |
@@ -231,7 +211,6 @@ Prioritet | 3 |
 Izvor/Podrijetlo | Šahovski savez |
 
 #### FZ12 - Pregled svih turnira
-Autor: _Luka Baksa_ <br>
 Identifikator | FZ12
 -|-
 **Zahtjev** | Sustav će omogućiti korisnicima pregled svih turnira.
@@ -243,7 +222,6 @@ Identifikator | FZ12
 Svi navedeni zahtjevi bit će realizirani u inicijalnoj verziji softvera.
 
 ### 1.4. Nefunkcionalni zahtjevi
-Autor: _Nika Antolić_ <br>
 <br>
 **Izgled softvera** <br>
 **NFZ-1**-  Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja. <br>
@@ -311,7 +289,6 @@ Naziv | Opis
 [![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Skica_ekrana_Autentifikacija_4.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Skica_ekrana_Autentifikacija_4.png)
 
 ## 2.3. Funkcionalnost 2
-Autor: _Nika Antolić_
 ### 2.3.1 Specifikacija slučaja korištenja "Upravljanje igračima"
 Upravljanje igračima | F02 |
 | ---- | -----|
@@ -355,7 +332,6 @@ Alternativni proces | **Dodavanje igrača:** <br> (1) Isto kao (1-2) <br> (2) Kl
 [![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/deaktiviraj_igraca.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/deaktiviraj_igraca.png)
 
 ## 2.4. Funkcionalnost 3
-Autor: _Luka Baksa_
 ### 2.4.1 Specifikacija slučaja korištenja "Upravljanje turnirima"
 Naziv | Opis
 -|-
@@ -415,7 +391,6 @@ Naziv | Opis
 
 
 ## 2.6. Funkcionalnost 5
-Autor: _Luka Baksa_
 ### 2.6.1 Specifikacija slučaja korištenja "Generiranje parova"
 Naziv | Opis
 -|-
@@ -439,7 +414,6 @@ Naziv | Opis
 [![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/skica2_fz5.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/skica1_fz5.png)
 ## 2.7. Funkcionalnost 6
 
-Autor: _Tomislav Ćosić_
 ### 2.7.1 Specifikacija slučaja korištenja "Evidencija rezultata partija"
 Naziv|Opis
 -|-
@@ -473,7 +447,6 @@ Alternativni proces 2| (1)-(3) Isto kao kod standardnog (4') Sudac odabire par i
 <br>
 
 ## 2.8. Funkcionalnost 7
-Autor: _Tomislav Ćosić_
 ### 2.8.1 Specifikacija slučaja korištenja "Prikaz rang liste turnira"
 Naziv|Opis
 -|-
@@ -507,7 +480,6 @@ Alternativni proces 1| (1') Sudac odabire turnir za koji nisu evidentirana sva k
 <br>
 
 ## 2.9. Funkcionalnost 8
-Autor: _Nika Antolić_
 ### 2.9.1 Specifikacija slučaja korištenja "Izračun rejtinga"
 Izračun rejtinga | F08 |
 | ---- | -----|
@@ -530,7 +502,6 @@ Preconditions | Sudac mora biti prijavljen u aplikaciju te rezultati moraju biti
 
 
 ## 2.10. Funkcionalnost 9
-Autor: _David Brckan_ <br>
 ### 2.10.1 Specifikacija slučaja korištenja "Pretraživanje igrača i turnira"
 Naziv | Opis
 -|-
@@ -558,7 +529,6 @@ Naziv | Opis
 
 
 ## 2.11. Funkcionalnost 10
-Autor: _Tomislav Ćosić_
 ### 2.11.1 Specifikacija slučaja korištenja "Pregled informacija o igračima"
 Naziv|Opis
 -|-
@@ -587,7 +557,6 @@ Standardni proces|(1) Korisnik odabire igrača za kojeg želi pregledati informa
 <br>
 
 ## 2.12. Funkcionalnost 11
-Autor: _Nika Antolić_
 ### 2.12.1 Specifikacija slučaja korištenja "Generiranje izvještaja o igračima"
 Generiranje izvještaja o igračima | F11 |
 | ---- | -----|
@@ -625,7 +594,6 @@ Alternativni proces | (1) Šahovski savez odabire opciju „Generiraj izvještaj
 <br>
 
 ## 2.13. Funkcionalnost 12
-Autor: _Luka Baksa_
 ### 2.13.1 Specifikacija slučaja korištenja "Pregled svih turnira"
 Naziv | Opis
 -|-
