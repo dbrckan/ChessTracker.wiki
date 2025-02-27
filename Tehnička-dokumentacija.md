@@ -223,24 +223,25 @@ Svi navedeni zahtjevi bit će realizirani u inicijalnoj verziji softvera.
 
 ### 1.4. Nefunkcionalni zahtjevi
 <br>
-**Izgled softvera** <br>
-**NFZ-1** -  Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja. <br>
-**NFZ-2** – Sustav će imati jednostavne i intuitivne kontrole i sučelje, s jasno označenim gumbima i funkcijama, kako bi korisnici svih razina iskustva mogli lako koristiti sustav.
+Izgled softvera
+<br>
+NFZ-1 -  Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja. <br>
+NFZ-2 – Sustav će imati jednostavne i intuitivne kontrole i sučelje, s jasno označenim gumbima i funkcijama, kako bi korisnici svih razina iskustva mogli lako koristiti sustav.
 <br>
 <br>
-**Upotrebljivost sustava** <br>
-**NFZ-3** – Sustav će biti jednostavan za korištenje te bi svi korisnici, bez obzira ne tehničko znanje, trebali moći obaviti osnovne funkcije <br>
-**NFZ-4** – Sustav će smanjiti mogućnost korisničkih pogrešaka u radu s aplikacijom implementiranjem validacija i uputa za unos podataka <br>
+Upotrebljivost sustava <br>
+NFZ-3 – Sustav će biti jednostavan za korištenje te bi svi korisnici, bez obzira ne tehničko znanje, trebali moći obaviti osnovne funkcije <br>
+NFZ-4 – Sustav će smanjiti mogućnost korisničkih pogrešaka u radu s aplikacijom implementiranjem validacija i uputa za unos podataka <br>
+<br>
+Performanse softvera <br>
+NFZ-5 – Sustav će omogućiti da svi rezultati i rejtinzi budu ažurirani u stvarnom vremenu, a svi statistički podaci bit će točno prikazani odmah nakon unosa <br> 
+<br>
+Izvođenje softvera i okruženja <br>
+NFZ-6 – Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom <br>
  <br>
-**Performanse softvera** <br>
-**NFZ-5** – Sustav će omogućiti da svi rezultati i rejtinzi budu ažurirani u stvarnom vremenu, a svi statistički podaci bit će točno prikazani odmah nakon unosa <br> 
-<br>
-**Izvođenje softvera i okruženja** <br>
-**NFZ-6** – Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom <br>
- <br>
-**Sigurnost i privatnost** <br>
-**NFZ-7** – Sustav će upotrebljavati podatke o korisnicima u skladu s odredbama GDPR-a. <br>
-**NFZ-8** – Sustav će omogućiti privatnost korisnika tako da će svaka uloga imati pristup samo onim podacima koji su relevantni za njihove zadatke. Na primjer, suci neće moći uređivati podatke igrača, a šahovski savez neće biti u mogućnosti mijenjati rezultate.
+Sigurnost i privatnost <br>
+NFZ-7 – Sustav će upotrebljavati podatke o korisnicima u skladu s odredbama GDPR-a. <br>
+NFZ-8 – Sustav će omogućiti privatnost korisnika tako da će svaka uloga imati pristup samo onim podacima koji su relevantni za njihove zadatke. Na primjer, suci neće moći uređivati podatke igrača, a šahovski savez neće biti u mogućnosti mijenjati rezultate.
 
 # 2. Dizajn softverskog sustava
 ## 2.1. Opis slučajeva korištenja
