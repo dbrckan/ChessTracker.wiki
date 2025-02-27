@@ -493,11 +493,11 @@ Alternativni proces | (1) Sudac unosi rezultat partije <br> (2) Sustav prepoznaj
 Preconditions | Sudac mora biti prijavljen u aplikaciju te rezultati moraju biti ispravno uneseni |
 
 ### 2.9.2 Dijagram podataka za FZ8
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/era_model_izracunRejtinga.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/era_model_izracunRejtinga.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/era_model_izracunRejtinga.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/era_model_izracunRejtinga.png)
 <br>
 
 ### 2.9.3 Dijagram slijeda za FZ8
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/dijagramslijeda_izracunRejtinga.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/dijagramslijeda_izracunRejtinga.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/dijagramslijeda_izracunRejtinga.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/dijagramslijeda_izracunRejtinga.png)
 <br>
 
 
@@ -516,16 +516,16 @@ Naziv | Opis
 **Alternativni procesi** | **A – Korisnik pretražuje igrača**: (1-3) Isto kao i standardni procesi, (4') Sustav ispisuje poruku o nepostojanju igrača za uneseni pojam. **B – Korisnik pretražuje turnire**: (1-3) Isto kao i standardni procesi, (4') Sustav ispisuje poruku o nepostojanju turnira za uneseni pojam.
 
 ### 2.10.2 Dijagram podataka za FZ9
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/ERAFZ09.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/ERAFZ09.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/ERAFZ09.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/ERAFZ09.png)
 
 ### 2.10.3 Dijagram klasa za FZ9
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Dijagram_klasa_FZ9.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Dijagram_klasa_FZ9.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram_klasa_FZ9.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram_klasa_FZ9.png)
 
 ### 2.10.4 Dijagram aktivnosti za FZ9
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Dijagram_aktivnosti_FZ9.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Dijagram_aktivnosti_FZ9.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram_aktivnosti_FZ9.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram_aktivnosti_FZ9.png)
 
 ### 2.10.5 Skica ekrana
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Skica_ekrana_FZ9.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Skica_ekrana_FZ9.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Skica_ekrana_FZ9.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Skica_ekrana_FZ9.png)
 
 
 ## 2.11. Funkcionalnost 10
@@ -543,17 +543,17 @@ Stanje sustava nakon pojave iznimke| Nije primjenjivo.
 Standardni proces|(1) Korisnik odabire igrača za kojeg želi pregledati informacije (2) Prikaz osnovnih informacija o igraču i evidentiranih partija i turnira u kojima je sudjelovao igrač
 
 ### 2.11.2 Dijagram podataka za FZ10
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Pregled_informacija_igraca_ERA.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Pregled_informacija_igraca_ERA.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Pregled_informacija_igraca_ERA.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Pregled_informacija_igraca_ERA.png)
 
 ### 2.11.3 Dijagram klasa za FZ10
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Dijagram%20klasa%20pregled%20informacija%20igraca.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/Dijagram%20klasa%20pregled%20informacija%20igraca.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram%20klasa%20pregled%20informacija%20igraca.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram%20klasa%20pregled%20informacija%20igraca.jpg)
 
 ### 2.11.4 Dijagram slijeda za FZ10
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/5b7c52707d984e87c726f7d82e822327bd75e189/Documentation/Dijagram%20slijeda%20pregled%20informacija%20igraca.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/5b7c52707d984e87c726f7d82e822327bd75e189/Documentation/Dijagram%20slijeda%20pregled%20informacija%20igraca.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram%20slijeda%20pregled%20informacija%20igraca.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram%20slijeda%20pregled%20informacija%20igraca.jpg)
 
 ### 2.11.5 Skice ekrana
 **Informacije o igraču**<br>
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/4ed93e592df664f883e8e0f4b2c930ef1f9d2999/Documentation/fz10.drawio.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/4ed93e592df664f883e8e0f4b2c930ef1f9d2999/Documentation/fz10.drawio.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz10.drawio.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz10.drawio.png)
 <br>
 
 ## 2.12. Funkcionalnost 11
@@ -569,28 +569,28 @@ Standardni proces | (1) Šahovski savez odabire opciju „Generiraj izvještaj�
 Alternativni proces | (1) Šahovski savez odabire opciju „Generiraj izvještaj“ <br> (2) Šahovski savez nije odabrao tip izvještaja <br> (3) Sustav prikazuje poruku o pogrešci |
 
 ### 2.12.2 Dijagram podataka za FZ11
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/izvjestaj_era.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/izvjestaj_era.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/izvjestaj_era.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/izvjestaj_era.png)
 <br>
 
 ### 2.12.3 Dijagram klasa za FZ11
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/dijagramklasa_izvjestaj.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/dijagramklasa_izvjestaj.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/dijagramklasa_izvjestaj.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/dijagramklasa_izvjestaj.png)
 <br>
 
 ### 2.12.4 Dijagram aktivnosti za FZ11
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/dijagramakt_izvjestaji.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/dijagramakt_izvjestaji.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/dijagramakt_izvjestaji.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/dijagramakt_izvjestaji.png)
 <br>
 
 ### 2.12.5 Skice ekrana
 **Izvještaj o registriranim korisnicima** <br>
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/registrirani_korisnici.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/registrirani_korisnici.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/registrirani_korisnici.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/registrirani_korisnici.png)
 <br>
 
 **Izvještaj o statistici igrača** <br>
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/statistika_igraca.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/statistika_igraca.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/statistika_igraca.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/statistika_igraca.png)
 <br>
 
 **Izvještaj o klubovima** <br>
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/statistika_kluba.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/statistika_kluba.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/statistika_kluba.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/statistika_kluba.png)
 <br>
 
 ## 2.13. Funkcionalnost 12
@@ -606,20 +606,20 @@ Naziv | Opis
 **Stanje sustava nakon pojave iznimke** | Prikazuje se poruka o grešci, a traženi podaci nisu prikazani.
 **Standardni proces** | A – Pregled svih turnira: (1-2) Kao i standardni proces, (3') Sustav prijavljuje grešku (npr. podaci nisu dostupni), (4') Šahovski savez vraća se na popis turnira ili pokušava ponovno otvoriti detalje turnira nakon što se greška otkloni.
 ### 2.13.2 Dijagram podataka za FZ12
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12_erd.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12_erd.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12_erd.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12_erd.png)
 ### 2.13.3 Dijagram klasa za FZ12
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12.jpg)
 ### 2.13.4 Dijagram slijeda za FZ12
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12_1.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12_1.jpg)
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12_2.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/fz12_2.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12_1.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12_1.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12_2.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/fz12_2.jpg)
 ### 2.13.5 Skice ekrana
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/skica3_fz12.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/skica3_fz12.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/skica3_fz12.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/skica3_fz12.png)
 
 # 3. Kompletan model podataka
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/era_rpp.png)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/master/Documentation/era_rpp.png)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/era_rpp.png)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/era_rpp.png)
 
 # 4. Kompletan dijagram klasa
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/5b7c52707d984e87c726f7d82e822327bd75e189/Documentation/Dijagram_klasa_potpuni.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/5b7c52707d984e87c726f7d82e822327bd75e189/Documentation/Dijagram_klasa_potpuni.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram_klasa_potpuni.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/Dijagram_klasa_potpuni.jpg)
 
 # 5. Arhitektura sustava
-[![image](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/fb87ac7405dc14d4134c162a68071a55bebb070c/Documentation/arhitektura.jpg)](https://github.com/foivz/rpp24-nantolic22-dbrckan22-tcosic22-lbaksa22/blob/fb87ac7405dc14d4134c162a68071a55bebb070c/Documentation/arhitektura.jpg)
+[![image](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/arhitektura.jpg)](https://github.com/dbrckan/ChessTracker/blob/main/Documentation/arhitektura.jpg)
