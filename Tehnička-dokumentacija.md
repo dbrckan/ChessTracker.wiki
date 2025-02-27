@@ -224,8 +224,8 @@ Svi navedeni zahtjevi bit će realizirani u inicijalnoj verziji softvera.
 ### 1.4. Nefunkcionalni zahtjevi
 <br>
 **Izgled softvera** <br>
-**NFZ-1**-  Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja. <br>
-**NFZ-2**– Sustav će imati jednostavne i intuitivne kontrole i sučelje, s jasno označenim gumbima i funkcijama, kako bi korisnici svih razina iskustva mogli lako koristiti sustav.
+**NFZ-1** -  Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja. <br>
+**NFZ-2** – Sustav će imati jednostavne i intuitivne kontrole i sučelje, s jasno označenim gumbima i funkcijama, kako bi korisnici svih razina iskustva mogli lako koristiti sustav.
 <br>
 <br>
 **Upotrebljivost sustava** <br>
